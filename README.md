@@ -6,9 +6,11 @@ paper, hiện chỉ có Claude Haiku/Sonnet) trên **qwen2.5-coder:7b và
 qwen3.5:9b** — đúng hai model mà báo cáo
 [it5440-5kh-local-runs](https://github.com/infinityrbx/it5440-5kh-local-runs)
 đã chạy trên D2/toolz. Mục tiêu: hoàn thành bảng chéo *cùng model × ba tác
-vụ* và kiểm tra trực tiếp giả thuyết quy mô mô hình của paper (hướng phát
-triển iii): khi cả repository nằm trong cửa sổ (a = 1), model nhỏ có giữ
-được độ chính xác 98–100% như Claude, hay u sụp?
+vụ* và tách quy mô mô hình khỏi loại tác vụ trong kết luận "hai nút thắt" của
+paper (Mục V-A): khi cả repository nằm trong cửa sổ (a = 1), model nhỏ có giữ
+được độ chính xác 98–100% như Claude, hay u thấp? (RUNPLAN viết theo bản khung
+cũ nên còn gọi là "giả thuyết quy mô / hướng phát triển iii"; giữ nguyên vì là
+bản đăng ký trước.)
 
 Kế hoạch thí nghiệm + giả thuyết đăng ký trước: **[RUNPLAN.md](RUNPLAN.md)**.
 
@@ -16,8 +18,9 @@ Kế hoạch thí nghiệm + giả thuyết đăng ký trước: **[RUNPLAN.md](
 
 - [x] Nguyên liệu sẵn sàng: code ccbench (vendored, commit `cc3e4e6`) + adapter
       Ollama native + configs + hàng đợi chạy đêm + script phân tích.
-- [ ] Chạy trên server GPU 24GB → xem **[SERVER_SETUP.md](SERVER_SETUP.md)**.
-- [ ] Kết quả thô gửi về → `analysis/analyze.py` + `figures.py` → **[REPORT.md](REPORT.md)**.
+- [x] Chạy trên server GPU 24GB (17/11/2026) → xem **[SERVER_SETUP.md](SERVER_SETUP.md)**.
+- [x] Kết quả thô gửi về → `analysis/analyze.py` + `figures.py` → **[REPORT.md](REPORT.md)**.
+- [x] Đoạn soạn sẵn cho paper → **[PAPER_S3_LOCAL.md](PAPER_S3_LOCAL.md)**.
 
 ## Cấu trúc
 

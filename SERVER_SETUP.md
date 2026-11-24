@@ -1,7 +1,7 @@
 # Hướng dẫn chạy trên server GPU (Linux, 24 GB VRAM)
 
 Toàn bộ lệnh dưới đây chạy **trên server**, tại thư mục làm việc
-`/home/vpcuser/AI_LAB/itadoritran`. Giả định: Ubuntu/Debian, GPU NVIDIA 24 GB
+`/home/vpcuser/AI_LAB/itadoritran`. Đã chạy thực tế trên CentOS Stream 9 (máy celldata); hướng dẫn cũng áp dụng cho Ubuntu/Debian. GPU NVIDIA 24 GB
 (đã có driver), Python ≥ 3.9. Repo này chỉ cần **thư viện chuẩn Python** —
 không pip install gì cả.
 

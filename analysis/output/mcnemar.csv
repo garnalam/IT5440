@@ -31,7 +31,7 @@ qwen2.5-coder-7b,claude-haiku-5-5,bm25_namegraph@16000,0,42,0.0000
 qwen2.5-coder-7b,claude-haiku-5-5,bm25_namegraph@2000,3,15,0.0075
 qwen2.5-coder-7b,claude-haiku-5-5,bm25_namegraph@4000,1,23,0.0000
 qwen2.5-coder-7b,claude-haiku-5-5,bm25_namegraph@8000,0,32,0.0000
-qwen2.5-coder-7b,claude-haiku-5-5,dgc@16000,0,42,0.0000
+qwen2.5-coder-7b,claude-haiku-5-5,dgc@16000,0,43,0.0000
 qwen2.5-coder-7b,claude-haiku-5-5,dgc@2000,2,26,0.0000
 qwen2.5-coder-7b,claude-haiku-5-5,dgc@4000,1,28,0.0000
 qwen2.5-coder-7b,claude-haiku-5-5,dgc@8000,0,33,0.0000
@@ -55,7 +55,7 @@ qwen2.5-coder-7b,claude-sonnet-5-5,bm25_namegraph@16000,0,45,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,bm25_namegraph@2000,1,23,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,bm25_namegraph@4000,0,26,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,bm25_namegraph@8000,0,38,0.0000
-qwen2.5-coder-7b,claude-sonnet-5-5,dgc@16000,0,45,0.0000
+qwen2.5-coder-7b,claude-sonnet-5-5,dgc@16000,0,46,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,dgc@2000,2,30,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,dgc@4000,1,31,0.0000
 qwen2.5-coder-7b,claude-sonnet-5-5,dgc@8000,0,36,0.0000
