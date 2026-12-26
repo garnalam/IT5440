@@ -1,0 +1,13 @@
+=== local_smoke start Tue Nov 17 10:21:04 AM UTC 2026 ===
+[local_smoke-20261117-102105] 32 jobs total, 0 already done, 32 to run
+  25/32 done (0 errors), 0.12 jobs/s
+  32/32 done (0 errors), 0.12 jobs/s
+[local_smoke-20261117-102105] finished: 32 ok, 0 errors -> /home/vpcuser/AI_LAB/itadoritran/IT5440/ccbench/results/local_smoke-20261117-102105/results.jsonl
+report: /home/vpcuser/AI_LAB/itadoritran/IT5440/ccbench/results/local_smoke-20261117-102105/report
+=== local_smoke exit=0 Tue Nov 17 10:25:21 AM UTC 2026 ===
+=== local_smoke start Tue Nov 17 10:34:33 AM UTC 2026 ===
+resuming results/local_smoke-20261117-102105
+[local_smoke-20261117-102105] 32 jobs total, 32 already done, 0 to run
+[local_smoke-20261117-102105] finished: 0 ok, 0 errors -> results/local_smoke-20261117-102105/results.jsonl
+report: results/local_smoke-20261117-102105/report
+=== local_smoke exit=0 Tue Nov 17 10:34:33 AM UTC 2026 ===

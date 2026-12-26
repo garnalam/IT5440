@@ -61,7 +61,8 @@ phân tích và báo cáo.
 | `ccbench/ccbench/providers/ollama_native.py` | **Thêm mới**: cầu nối để ccbench gọi mô hình qua Ollama |
 | `ccbench/configs/local_*.json` | **Thêm mới**: cấu hình chạy thử và chạy chính cho từng mô hình |
 | `ccbench/results/local_*/` | **Kết quả mới**: câu trả lời gốc, điểm và thông tin cấu hình của từng lượt |
-| `logs/` | Log của hàng đợi trên server (không đưa lên git) |
+| `logs/` | Log gốc của hàng đợi trên server, giữ nguyên không chỉnh sửa |
+| `NHATKY_CHAY.md` | Nhật ký chạy: từng bước, giờ, số lượt, lỗi, dẫn về dòng log tương ứng |
 | `analysis/analyze.py` | Tính lại mọi bảng và kiểm định từ log thô (chỉ dùng thư viện chuẩn Python) |
 | `analysis/figures.py` | Vẽ hình |
 | `analysis/output/` | Bảng, hình và số liệu đầu ra |
@@ -300,6 +301,8 @@ Hai trở ngại gặp phải khi cài (đã ghi lại trong [SERVER_SETUP.md](S
   (không có quyền ghi). Đã đè bằng thư mục riêng trong thư mục người dùng.
 
 ### 5.3 Chạy
+
+Nhật ký chi tiết kèm trích log gốc: [NHATKY_CHAY.md](NHATKY_CHAY.md).
 
 | Bước | Thời gian (UTC, 17/11/2026) | Số lượt | Kết quả |
 |---|---|---|---|
@@ -650,3 +653,4 @@ phân tích: `analysis/output/` (SUMMARY.md, cells.csv, decomposition.csv, mcnem
   thiếu code; liệt kê và phân tích độ nhạy cho các câu bị cắt; kiểm tra cắt prompt bằng số token thật.
 - **24/11/2026.** Viết lại toàn bộ cho dễ đọc; bổ sung các phần repo là gì, bối cảnh paper, phần đóng
   góp vào paper, quá trình thực hiện và ý nghĩa. Số liệu không đổi so với bản 23/11.
+- **26/12/2026.** Đưa log gốc (`logs/`) lên repo và thêm nhật ký chạy. Số liệu không đổi.

@@ -20,6 +20,7 @@ Kế hoạch thí nghiệm + giả thuyết đăng ký trước: **[RUNPLAN.md](
       Ollama native + configs + hàng đợi chạy đêm + script phân tích.
 - [x] Chạy trên server GPU 24GB (17/11/2026) → xem **[SERVER_SETUP.md](SERVER_SETUP.md)**.
 - [x] Kết quả thô gửi về → `analysis/analyze.py` + `figures.py` → **[REPORT.md](REPORT.md)**.
+- [x] Nhật ký chạy → **[NHATKY_CHAY.md](NHATKY_CHAY.md)**, log gốc trong [logs/](logs/).
 - [x] Đoạn soạn sẵn cho paper → **[PAPER_S3_LOCAL.md](PAPER_S3_LOCAL.md)**.
 
 ## Cấu trúc

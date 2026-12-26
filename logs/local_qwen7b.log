@@ -1,0 +1,74 @@
+=== local_qwen7b start Tue Nov 17 10:34:33 AM UTC 2026 ===
+[local_qwen7b-20261117-103433] 1536 jobs total, 0 already done, 1536 to run
+  25/1536 done (1 errors), 0.13 jobs/s
+  50/1536 done (1 errors), 0.17 jobs/s
+  75/1536 done (1 errors), 0.18 jobs/s
+  100/1536 done (1 errors), 0.19 jobs/s
+  125/1536 done (1 errors), 0.19 jobs/s
+  150/1536 done (1 errors), 0.20 jobs/s
+  175/1536 done (1 errors), 0.20 jobs/s
+  200/1536 done (1 errors), 0.20 jobs/s
+  225/1536 done (1 errors), 0.20 jobs/s
+  250/1536 done (1 errors), 0.21 jobs/s
+  275/1536 done (1 errors), 0.21 jobs/s
+  300/1536 done (1 errors), 0.21 jobs/s
+  325/1536 done (1 errors), 0.21 jobs/s
+  350/1536 done (1 errors), 0.21 jobs/s
+  375/1536 done (1 errors), 0.21 jobs/s
+  400/1536 done (1 errors), 0.21 jobs/s
+  425/1536 done (1 errors), 0.21 jobs/s
+  450/1536 done (1 errors), 0.21 jobs/s
+  475/1536 done (1 errors), 0.22 jobs/s
+  500/1536 done (1 errors), 0.21 jobs/s
+  525/1536 done (1 errors), 0.22 jobs/s
+  550/1536 done (1 errors), 0.22 jobs/s
+  575/1536 done (1 errors), 0.22 jobs/s
+  600/1536 done (1 errors), 0.22 jobs/s
+  625/1536 done (1 errors), 0.22 jobs/s
+  650/1536 done (1 errors), 0.22 jobs/s
+  675/1536 done (1 errors), 0.22 jobs/s
+  700/1536 done (1 errors), 0.22 jobs/s
+  725/1536 done (1 errors), 0.22 jobs/s
+  750/1536 done (1 errors), 0.22 jobs/s
+  775/1536 done (1 errors), 0.22 jobs/s
+  800/1536 done (1 errors), 0.22 jobs/s
+  825/1536 done (1 errors), 0.22 jobs/s
+  850/1536 done (1 errors), 0.22 jobs/s
+  875/1536 done (1 errors), 0.22 jobs/s
+  900/1536 done (1 errors), 0.22 jobs/s
+  925/1536 done (1 errors), 0.22 jobs/s
+  950/1536 done (1 errors), 0.22 jobs/s
+  975/1536 done (1 errors), 0.22 jobs/s
+  1000/1536 done (1 errors), 0.22 jobs/s
+  1025/1536 done (1 errors), 0.22 jobs/s
+  1050/1536 done (1 errors), 0.22 jobs/s
+  1075/1536 done (1 errors), 0.22 jobs/s
+  1100/1536 done (1 errors), 0.22 jobs/s
+  1125/1536 done (1 errors), 0.22 jobs/s
+  1150/1536 done (1 errors), 0.22 jobs/s
+  1175/1536 done (1 errors), 0.22 jobs/s
+  1200/1536 done (1 errors), 0.22 jobs/s
+  1225/1536 done (1 errors), 0.22 jobs/s
+  1250/1536 done (1 errors), 0.22 jobs/s
+  1275/1536 done (1 errors), 0.22 jobs/s
+  1300/1536 done (1 errors), 0.22 jobs/s
+  1325/1536 done (1 errors), 0.22 jobs/s
+  1350/1536 done (1 errors), 0.22 jobs/s
+  1375/1536 done (1 errors), 0.22 jobs/s
+  1400/1536 done (1 errors), 0.22 jobs/s
+  1425/1536 done (1 errors), 0.22 jobs/s
+  1450/1536 done (1 errors), 0.22 jobs/s
+  1475/1536 done (1 errors), 0.23 jobs/s
+  1500/1536 done (1 errors), 0.23 jobs/s
+  1525/1536 done (1 errors), 0.22 jobs/s
+  1536/1536 done (1 errors), 0.22 jobs/s
+[local_qwen7b-20261117-103433] finished: 1535 ok, 1 errors -> /home/vpcuser/AI_LAB/itadoritran/IT5440/ccbench/results/local_qwen7b-20261117-103433/results.jsonl
+report: /home/vpcuser/AI_LAB/itadoritran/IT5440/ccbench/results/local_qwen7b-20261117-103433/report
+=== local_qwen7b exit=0 Tue Nov 17 12:28:42 PM UTC 2026 ===
+=== local_qwen7b start Tue Nov 17 04:47:07 PM UTC 2026 ===
+resuming results/local_qwen7b-20261117-103433
+[local_qwen7b-20261117-103433] 1536 jobs total, 1535 already done, 1 to run
+  1/1 done (1 errors), 0.01 jobs/s
+[local_qwen7b-20261117-103433] finished: 0 ok, 1 errors -> results/local_qwen7b-20261117-103433/results.jsonl
+report: results/local_qwen7b-20261117-103433/report
+=== local_qwen7b exit=0 Tue Nov 17 04:48:41 PM UTC 2026 ===
